@@ -1,0 +1,106 @@
+@font-face {
+  font-family: Pacifico;
+  src: url(font/Pacifico-Regular.ttf);
+}
+@font-face {
+  font-family: Fjalla;
+  src: url(font/FjallaOne-Regular.ttf);
+}
+@font-face {
+  font-family: Robotto;
+  src: url(font/Roboto-VariableFont_wdth\,wght.ttf);
+}
+body{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.nav{background-color: #2877a3;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    gap: 50px;
+}
+.list{
+    display: flex;
+    width: 55%;
+    height: 50px;
+    justify-content: space-between;
+}
+li{ padding-top: 34px;
+    list-style: none;
+    color: white;
+    font-size: 20px;
+    font-family: Robotto;
+}
+
+.logo{padding-top: 23px;  
+}
+.main{background-color: #B0E0E6;
+    width: 100%;
+    height: 1000px;
+    display: flex;
+    justify-content: center;
+    padding-top: 80px;
+    flex-wrap: wrap;
+    column-gap: 160px;
+    row-gap: 30px;
+
+}
+.size{
+    width: 200px;
+    height: 180px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+.box1 {
+      background: linear-gradient(135deg, #244c66, #2e86ab, #68b0ab);
+    }
+    .box2 {
+      background: radial-gradient(circle at top left, #3b6978, #204051, #3b6978);
+    }
+    .box3 {
+      background: conic-gradient(from 180deg at 50% 50%, #5f4b8b, #65799b, #5f4b8b);
+    }
+    .box4 {
+      background:
+        radial-gradient(circle at bottom right, rgba(255,255,255,0.15), transparent 50%),
+        linear-gradient(145deg, #2a5061, #4e8098, #6fb1c5);
+    }
+    .box5 {
+      background: conic-gradient(from 60deg at 50% 50%, #f2994a, #f6d365, #f2994a);
+      color: #2a2a2a;
+    }
+    .box6 {
+      background: radial-gradient(circle at bottom left, #588157, #3a5a40, #2a3d2f);
+    }
+    .box7 {
+      background: linear-gradient(135deg, #374785, #4e54c8, #8f94fb);
+    }
+    .box8 {
+      background: conic-gradient(from 90deg, #43cea2, #185a9d, #43cea2);
+    }
+    .box1:hover{transform: rotate(270deg);
+          transition: all 4s;
+    }
+    .box2:hover{transform: scale(1.3);
+      transition: all 4s;
+    }
+    .box3:hover{transform: rotate(360deg);
+      transition: all 4s;
+    }
+    .box4:hover{transform: skew(20deg, 40deg);
+      transition: all 4s;
+    } 
+    .box5:hover{transform: rotateX(180deg);
+      transition: all 3s;
+    }
+.box6:hover{transform: translate(+300px);
+      transition: all 4s;
+    }
+.box7:hover{transform: translate(-300px);
+  transition: all 4s;
+}
+.box8:hover{transform: matrix(1, 0.3, 0.3, 1, 100, 50);
+  transition: all 4s;
+}
